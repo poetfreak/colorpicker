@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Color Picker
+Comment=Pick a color from anywhere on the screen
+Exec=colorpicker
+Icon=gnome-color-chooser
+Terminal=false
+Type=Application
+Categories=Graphics;
+Path=
+StartupNotify=false

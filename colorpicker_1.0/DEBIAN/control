@@ -1,0 +1,9 @@
+Package: colorpicker
+Version: 1.0
+Section: graphics
+Priority: optional
+Architecture: amd64
+Maintainer: Eric Sebasta <poetfreak@hotmail.com>
+Depends: libx11-6, xclip, libnotify-bin
+Description: Simple X11 color picker written in FreeBASIC
+ A small tool that lets you click anywhere on the screen and copies the color to the clipboard.
